@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preguntas</title>
+    <link rel="stylesheet" href="inicio.css" />
+</head>
+<body>
+    <div class="content">
+        <form id="form">
+            <div>
+                <label for="name">Pregunta:</label>
+                <input type="text" id="pregunta" name="pregunta"/>
+            </div>
+            <fieldset>
+                <div>
+                    <input type="radio" id="verdadero" name="valores" value="verdadero" />
+                    <label for="verdadero">Verdadero</label>
+                </div>
+                <div>
+                    <input type="radio" id="falso" name="valores" value="falso" />
+                    <label for="falso">Falso</label>
+                </div>
+            </fieldset>
+            <div>
+                <label for="name">Puntuación:</label>
+                <input type="number" id="puntuacion" name="puntuacion" min="0" max="9"/>
+            </div>
+            <div>
+                <button type="reset" id="cancelar">Cancelar</button>
+                <button type="submit" id="grabar" disabled>Grabar</button>
+            </div>
+        </form>
+        <div id="placeholder_cookies">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Pregunta</th>
+                        <th>Respuesta</th>
+                        <th>Puntuación</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody id="tbody">
+                </tbody>
+            </table>
+            <div id="mensaje">
+                <p>Cargando preguntas...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="./cookies.js"></script>
+    <script src="./preguntas.js"></script>
+</body>
+</html>

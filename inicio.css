@@ -1,0 +1,27 @@
+.ocultar{
+    display: none;
+}
+
+.content{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+table {
+    border-collapse: collapse;
+    border-spacing: 18px;
+    width: 100%;
+}
+
+table td, table th {
+    border-style: solid;
+    border-width: 2px;
+    border-color: black;
+    padding: 8px;;
+}
+
+#form > div, fieldset{
+    margin-bottom: 12px;
+}
